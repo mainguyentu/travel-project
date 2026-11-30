@@ -82,7 +82,8 @@
     build:
       context: ./frontend
     env_file:
-      - ./frontend/.env
+      - path: ./frontend/.env
+        required: false # local dev file (gitignored); CI static check runs without it
     environment:
       APP_NAME: "Alats Travel DaNang"
       APP_ENV: production
