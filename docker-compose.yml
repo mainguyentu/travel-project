@@ -81,9 +81,11 @@
   frontend:
     build:
       context: ./frontend
+    env_file:
+      - path: ./frontend/.env
+        required: false # local dev file (gitignored); CI static check runs without it
     environment:
       APP_NAME: "Alats Travel DaNang"
-      APP_KEY: "base64:fhcb1MWnN5UPYfz63AL8Z67++LXxdZTJPfhDShWlRfE="
       APP_ENV: production
       APP_DEBUG: "false"
       APP_URL: "http://127.0.0.1:8080"
